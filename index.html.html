@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>تم ۳ — دنیای عدد و جمع</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --red:#FF6B6B;
+  --orange:#FFA94D;
+  --yellow:#FFD43B;
+  --green:#4ECB71;
+  --teal:#3FD9C4;
+  --blue:#4DA3FF;
+  --purple:#9B7EDE;
+  --pink:#FF6FA0;
+  --ink:#3A3355;
+}
+
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html,body{
+  width:100%;
+  height:100%;
+  overflow:hidden;
+}
+
+body{
+  font-family:"Vazirmatn",sans-serif;
+  color:var(--ink);
+  background:
+    radial-gradient(circle at 12% 12%,#FFF3D6 0%,transparent 45%),
+    radial-gradient(circle at 88% 88%,#D9F2FF 0%,transparent 45%),
+    linear-gradient(160deg,#FFFBEF,#F3FBFF 50%,#F2FFF6);
+  touch-action:none;
+}
+
+#viewport{
+  position:fixed;
+  inset:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+#stage{
+  position:relative;
+  width:1600px;
+  height:900px;
+  transform-origin:center;
+  flex-shrink:0;
+}
+
+.slide{
+  position:absolute;
+  inset:0;
+  display:none;
+  flex-direction:column;
+  padding:46px 90px 105px;
+  overflow:hidden;
+}
+
+.slide.active{
+  display:flex;
+  animation:show .3s ease;
+}
+
+@keyframes show{
+  from{
+    opacity:0;
+    transform:translateX(20px);
+  }
+  to{
+    opacity:1;
+    transform:none;
+ 
